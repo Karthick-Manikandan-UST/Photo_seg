@@ -1,0 +1,6 @@
+.venv/
+.env
+data/raw/
+export/
+approvals.jsonl
+__pycache__/
